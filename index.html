@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FOCUS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>FOCUS</h1>
+      <button id="toggle-theme">Switch to Dark Mode</button>
+    </header>
+    <main>
+      <div class="file-upload">
+        <input type="file" id="file-input" />
+      </div>
+      <div id="file-content" class="card"></div>
+      <div id="controls" class="controls">
+        <div>
+          <button id="continue-button">Continue</button>
+          <small id="continue-helper-text" class="helper-text"
+            >or say "Go Next"</small
+          >
+        </div>
+        <select id="voice-select"></select>
+
+        <!-- Speed Control -->
+        <div class="control-item">
+          <label for="speed-control">Speed:</label>
+          <input
+            type="range"
+            id="speed-control"
+            min="0.1"
+            max="2"
+            step="0.1"
+            value="0.85"
+          />
+          <span id="speed-value">0.85</span>
+        </div>
+
+        <!-- Pitch Control -->
+        <div class="control-item">
+          <label for="pitch-control">Pitch:</label>
+          <input
+            type="range"
+            id="pitch-control"
+            min="0"
+            max="2"
+            step="0.1"
+            value="0.85"
+          />
+          <span id="pitch-value">0.85</span>
+        </div>
+
+        <!-- Volume Control -->
+        <div class="control-item">
+          <label for="volume-control">Volume:</label>
+          <input
+            type="range"
+            id="volume-control"
+            min="0"
+            max="1"
+            step="0.1"
+            value="1"
+          />
+          <span id="volume-value">1</span>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <p>&copy; 2024 FOCUS. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
